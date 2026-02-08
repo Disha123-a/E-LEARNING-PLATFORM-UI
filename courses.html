@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Courses</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Courses</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="progress.html">Progress</a>
+    </nav>
+</header>
+
+<div class="course-container">
+
+    <div class="course-card">
+        <h3>Web Development Basics</h3>
+        <p>Learn HTML, CSS, and JavaScript.</p>
+        <p>⏱ Duration: 4 Weeks</p>
+        <p>⭐ Rating: 4.8 / 5</p>
+
+        <iframe width="300" height="180"
+            src="https://www.youtube.com/embed/UB1O30fR-EE"
+            frameborder="0"
+            allowfullscreen>
+        </iframe>
+
+        <button onclick="markComplete('web')">
+            Mark as Completed
+        </button>
+    </div>
+
+    <div class="course-card">
+        <h3>Java for Beginners</h3>
+        <p>Understand Java programming.</p>
+        <p>⏱ Duration: 6 Weeks</p>
+        <p>⭐ Rating: 4.7 / 5</p>
+
+        <iframe width="300" height="180"
+            src="https://www.youtube.com/embed/eIrMbAQSU34"
+            frameborder="0"
+            allowfullscreen>
+        </iframe>
+
+        <button onclick="markComplete('java')">
+            Mark as Completed
+        </button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
