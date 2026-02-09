@@ -37,3 +37,6 @@ This project demonstrates several important front-end development concepts, incl
 The E-Learning Platform UI is a beginner-friendly project that focuses on front-end design and user experience. It can be further expanded by adding backend functionality such as user authentication, course enrollment, database storage, and real progress tracking. This project serves as a strong foundation for building a complete full-stack e-learning application in the future.
 
 OUTPUT:
+
+<img width="1191" height="580" alt="image" src="https://github.com/user-attachments/assets/5798fd54-cc09-4141-9c29-4cb16a04d7ac" />
+
